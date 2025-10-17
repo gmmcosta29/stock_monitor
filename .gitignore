@@ -1,0 +1,28 @@
+# Build artifacts
+build/
+*.o
+*.exe
+stock_monitor
+
+#IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+#macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+#Compiled libraries
+*.a
+*.so
+*.dylib
+
+#CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
